@@ -1,0 +1,96 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\FakhriB\\source\\repos\\Task class library\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2E485C9A-4643-4CBC-8FCA-2D144413628B}|Models\\Models.csproj|c:\\users\\fakhrib\\source\\repos\\task class library\\models\\manager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2E485C9A-4643-4CBC-8FCA-2D144413628B}|Models\\Models.csproj|solutionrelative:models\\manager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C33162A3-8E9C-46A7-989C-05EA721C46F1}|Task class library\\Task class library.csproj|c:\\users\\fakhrib\\source\\repos\\task class library\\task class library\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C33162A3-8E9C-46A7-989C-05EA721C46F1}|Task class library\\Task class library.csproj|solutionrelative:task class library\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E485C9A-4643-4CBC-8FCA-2D144413628B}|Models\\Models.csproj|c:\\users\\fakhrib\\source\\repos\\task class library\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2E485C9A-4643-4CBC-8FCA-2D144413628B}|Models\\Models.csproj|solutionrelative:models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E485C9A-4643-4CBC-8FCA-2D144413628B}|Models\\Models.csproj|c:\\users\\fakhrib\\source\\repos\\task class library\\models\\assistant.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2E485C9A-4643-4CBC-8FCA-2D144413628B}|Models\\Models.csproj|solutionrelative:models\\assistant.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Manager.cs",
+              "DocumentMoniker": "C:\\Users\\FakhriB\\source\\repos\\Task class library\\Models\\Manager.cs",
+              "RelativeDocumentMoniker": "Models\\Manager.cs",
+              "ToolTip": "C:\\Users\\FakhriB\\source\\repos\\Task class library\\Models\\Manager.cs",
+              "RelativeToolTip": "Models\\Manager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T05:13:02.136Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Assistant.cs",
+              "DocumentMoniker": "C:\\Users\\FakhriB\\source\\repos\\Task class library\\Models\\Assistant.cs",
+              "RelativeDocumentMoniker": "Models\\Assistant.cs",
+              "ToolTip": "C:\\Users\\FakhriB\\source\\repos\\Task class library\\Models\\Assistant.cs",
+              "RelativeToolTip": "Models\\Assistant.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T05:12:54.981Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "C:\\Users\\FakhriB\\source\\repos\\Task class library\\Models\\Employee.cs",
+              "RelativeDocumentMoniker": "Models\\Employee.cs",
+              "ToolTip": "C:\\Users\\FakhriB\\source\\repos\\Task class library\\Models\\Employee.cs",
+              "RelativeToolTip": "Models\\Employee.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T05:11:21.6Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\FakhriB\\source\\repos\\Task class library\\Task class library\\Program.cs",
+              "RelativeDocumentMoniker": "Task class library\\Program.cs",
+              "ToolTip": "C:\\Users\\FakhriB\\source\\repos\\Task class library\\Task class library\\Program.cs",
+              "RelativeToolTip": "Task class library\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T05:10:40.228Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

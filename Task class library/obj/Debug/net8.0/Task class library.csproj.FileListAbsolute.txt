@@ -1,0 +1,18 @@
+C:\Users\FakhriB\source\repos\Task class library\Task class library\bin\Debug\net8.0\Task class library.exe
+C:\Users\FakhriB\source\repos\Task class library\Task class library\bin\Debug\net8.0\Task class library.deps.json
+C:\Users\FakhriB\source\repos\Task class library\Task class library\bin\Debug\net8.0\Task class library.runtimeconfig.json
+C:\Users\FakhriB\source\repos\Task class library\Task class library\bin\Debug\net8.0\Task class library.dll
+C:\Users\FakhriB\source\repos\Task class library\Task class library\bin\Debug\net8.0\Task class library.pdb
+C:\Users\FakhriB\source\repos\Task class library\Task class library\bin\Debug\net8.0\Models.dll
+C:\Users\FakhriB\source\repos\Task class library\Task class library\bin\Debug\net8.0\Models.pdb
+C:\Users\FakhriB\source\repos\Task class library\Task class library\obj\Debug\net8.0\Task class library.csproj.AssemblyReference.cache
+C:\Users\FakhriB\source\repos\Task class library\Task class library\obj\Debug\net8.0\Task class library.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\FakhriB\source\repos\Task class library\Task class library\obj\Debug\net8.0\Task class library.AssemblyInfoInputs.cache
+C:\Users\FakhriB\source\repos\Task class library\Task class library\obj\Debug\net8.0\Task class library.AssemblyInfo.cs
+C:\Users\FakhriB\source\repos\Task class library\Task class library\obj\Debug\net8.0\Task class library.csproj.CoreCompileInputs.cache
+C:\Users\FakhriB\source\repos\Task class library\Task class library\obj\Debug\net8.0\Task cla.850F6DB0.Up2Date
+C:\Users\FakhriB\source\repos\Task class library\Task class library\obj\Debug\net8.0\Task class library.dll
+C:\Users\FakhriB\source\repos\Task class library\Task class library\obj\Debug\net8.0\refint\Task class library.dll
+C:\Users\FakhriB\source\repos\Task class library\Task class library\obj\Debug\net8.0\Task class library.pdb
+C:\Users\FakhriB\source\repos\Task class library\Task class library\obj\Debug\net8.0\Task class library.genruntimeconfig.cache
+C:\Users\FakhriB\source\repos\Task class library\Task class library\obj\Debug\net8.0\ref\Task class library.dll
